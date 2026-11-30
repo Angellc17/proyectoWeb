@@ -1,0 +1,19 @@
+[
+    {   
+        "id" : 1,
+        "nombre": "Angel",
+        "apellido": "Lazarte",
+        "edad": 24,
+        "departamento": "Desarrollo",
+        "cargo": "Analista"
+    },
+
+    {   
+        "id": 2, 
+        "nombre": "Pepe",
+        "apellido": "Gomez",
+        "edad": 34,
+        "departamento": "Marketing",
+        "cargo": "Coordinador"
+    }
+]
